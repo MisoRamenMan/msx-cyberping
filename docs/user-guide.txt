@@ -1,0 +1,37 @@
+CYBERPING 1.0.0
+ESERAMair でつないだ MSX のネット環境を見るアプリ
+
+■ 必要なもの
+・VRAM 128KB の MSX2 / MSX2+ / MSX turbo R
+・Wi-Fi の設定が済んだ ESERAMair
+実機で確認したのは Sony HB-F1XV + ESERAMair (FW v1.5) だけです。
+
+■ 使い方
+・ESERAMair のディスクに CPING.BIN、CPING.DAT、CPING.BAS の 3 つを
+  入れ、そのドライブで BASIC から RUN"CPING.BAS" とします。
+・cyberping.dsk は同じファイルを入れた 720KB のディスクイメージです。
+  自動で始まるのは、そのディスクが A: ドライブになったときだけです。
+  このイメージからの起動は、実機ではまだ確認していません。
+・起動すると測定が 1 回始まります。DONE と出たら終わりです。
+
+■ キー
+SPACE  もう一度測る
+H      測定の履歴 (直近 8 回。CPING.LOG に残ります)
+D      接続の診断
+W      見張り (1 秒ごとに PING。途切れた回数を数えます)
+I      外部 IP を隠す / 出す
+ESC    小画面を閉じる / 終わる
+
+■ 知っておいてほしいこと
+・「接続品質」は電波の強さではありません。ルーターへの PING の
+  応答・ゆれ・損失から出しています。
+・「802.11n 2.4GHz」は ESERAMair の仕様で、測った値ではありません。
+・速さは MSX と ESERAMair を通した値です。
+・測定には Cloudflare の公開サーバー speed.cloudflare.com を、
+  暗号化なしの HTTP で使います。1 回の通信量は最大で約 1.1MB です。
+  Cloudflare とは関係のない、個人が作ったアプリです。
+・画面の写真を人に見せるときは、先に I キーで外部 IP を隠してください。
+
+■ ライセンス
+MIT License (LICENSE.txt)。無保証です。
+漢字は東雲フォント (Public Domain) です (THIRD-PARTY-NOTICES.txt)。
